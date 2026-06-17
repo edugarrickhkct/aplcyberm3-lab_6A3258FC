@@ -1,0 +1,11 @@
+2025-06-01 08:15:22 user=alice login success ip=192.168.1.10
+2025-06-01 08:17:45 user=bob login failed password error ip=192.168.1.15
+2025-06-01 08:18:02 user=bob login success ip=192.168.1.15
+2025-06-01 09:30:11 user=charlie login failed account locked ip=10.0.0.55
+2025-06-01 09:31:05 user=alice access file=/etc/config result=denied
+2025-06-01 10:00:33 user=david login failed invalid user ip=203.0.113.88
+2025-06-01 10:01:20 user=david login failed invalid user ip=203.0.113.88
+2025-06-01 10:02:05 user=david login failed invalid user ip=203.0.113.88
+2025-06-01 10:02:50 user=david login success ip=203.0.113.88
+2025-06-01 11:20:00 user=eve login success ip=192.168.1.200
+2025-06-01 11:21:30 user=eve delete file=/var/log/secure result=success

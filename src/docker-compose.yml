@@ -1,0 +1,8 @@
+services:   
+  kali:
+    container_name: kali
+    build:
+      context: ./build
+    volumes:
+      - .:/home/kali/src
+      
